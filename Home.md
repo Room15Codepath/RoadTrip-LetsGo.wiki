@@ -21,3 +21,6 @@
 * [ ] Detail view shows name, address, rating, description and a map 
 * [ ] When user clicks on the map, it will expand to full screen and display a ‘Get directions’ button
 * [ ] When the ‘Get directions’ button is clicked, an intent is sent to google maps for automatically entering the start and stop locations in google maps app
+
+## Tentative Schema
+![Schema](https://i.imgur.com/7l5ijz1.png)
