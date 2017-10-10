@@ -9,9 +9,9 @@
 * [ ] After origin and destination are selected, user can view a list of types of stops, targeted stops are: (displayed as icon buttons) Restaurant, Cafe, Mall, Gas Station, ATM / Bank
 ### Generate Route
 * [ ] When user clicks on ‘find stops’ button, address is sent to Geocoding API to get lat and lon values
-* [ ] Get waypoints from Direction API and nearby points of interests from Yelp’s API
-* [ ] User can toggle between map view and list view (default to map view) 
+* [ ] Get waypoints from Direction API and nearby points of interests from Yelp’s API 
 ### Viewing Results
+* [ ] User can toggle between map view and list view (default to map view)
 * [ ] When map view is clicked, user is shown a map consisting of a route drawn from origin to destination
 * [ ] User can view points of interests along the route 
 * [ ] When a point is clicked, a popup consisting of name, address, opening hours, rating of the place is displayed 
